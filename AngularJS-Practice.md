@@ -14,11 +14,12 @@ Finally, I love Angular because of its flexibility regarding server communicatio
 
 # Getting Started 
 ### Tools
-[WrapBootstrap](https://wrapbootstrap.com/)
-[angular-seed](https://github.com/angular/angular-seed)
-[Bower](http://bower.io/)
-[Karma](http://karma-runner.github.io/0.10/index.html)
-[Jasmine](https://github.com/jasmine/jasmine)
+* [WrapBootstrap](https://wrapbootstrap.com/)
+* [angular-seed](https://github.com/angular/angular-seed)
+* [Bower](http://bower.io/)
+* [Karma](http://karma-runner.github.io/0.10/index.html)
+* [Jasmine](https://github.com/jasmine/jasmine)
+
 
 ## Refference
 [A Step-by-Step Tutorial for Your First AngularJS App](http://www.toptal.com/angular-js/a-step-by-step-guide-to-your-first-angularjs-app)
